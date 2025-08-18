@@ -2,7 +2,7 @@ import React from 'react'
 
 const Incio = () => {
   return (
-    <div>Incio</div>
+    <h1 className='display-3 text-danger mt-3'>Incio</h1>
   )
 }
 
