@@ -1,4 +1,3 @@
-import React from 'react'
 import itemsMenu from '../../Constants/items-menu'
 import NavItem from './NavItem'
 
